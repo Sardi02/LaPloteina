@@ -17,6 +17,14 @@ body {
     background-color: #2B231E;
     color: #FFFFFF;
 }
+/*
+Defensa
+*/
+body {
+    margin: 0;
+    background-color: #482814;
+    color: #ffffff;
+}
 
 main {
     padding: 20px;
