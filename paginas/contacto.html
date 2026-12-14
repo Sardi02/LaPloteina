@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto - LaPloteina</title>
+    <!-- Mis estilos -->
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body id="arriba">
+
+    <!-- Cabecera: logo y menú -->
+    <header>
+        <a class="logo" href="../index.html">
+            <img src="../img/logo.png" alt="Logo de LaPloteina" width="300" height="85">
+        </a>
+        <nav class="menu">
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="gold-standard.html">Gold Standard</a></li>
+                <li><a href="evolate.html">Evolate</a></li>
+                <li><a href="contacto.html" class="activa">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Cuerpo de la página -->
+    <main>
+        <section class="centrado">
+            <h1>Contacto</h1>
+            <p>Si necesitas ayuda o has visto un dato mal, escríbenos.</p>
+            <p>El borde del formulario es naranja si falta algo y verde cuando todo está bien.</p>
+        </section>
+
+        <section class="contenedor">
+            <!-- Formulario de ejemplo: no hay servidor, no se guardan los datos -->
+            <form action="gracias.html" method="get">
+
+                <!-- Texto: nombre y apellido, solo letras -->
+                <label for="nombre">Nombre y apellido</label>
+                <input type="text" id="nombre" pattern="[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]{2,20}( [A-Za-zÁÉÍÓÚÜÑáéíóúüñ]{2,20})+" title="Nombre y apellido, solo letras" placeholder="Ana García" required>
+                <p class="ayuda">Escribe tu nombre y al menos un apellido.</p>
+
+                <!-- Correo -->
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" pattern="[A-Za-z0-9._]+@[A-Za-z0-9]+\.(es|com)" title="Un correo terminado en .es o .com" placeholder="ana@correo.com" required>
+                <p class="ayuda">Tiene que terminar en .es o .com</p>
+
+                <!-- Teléfono: 9 números -->
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" pattern="[6-9][0-9]{8}" title="9 números seguidos" placeholder="612345678" required>
+                <p class="ayuda">9 números seguidos que empiecen por 6, 7, 8 o 9.</p>
+
+                <!-- Código postal: 5 números -->
+                <label for="postal">Código postal</label>
+                <input type="text" id="postal" pattern="(0[1-9]|[1-4][0-9]|5[0-2])[0-9]{3}" title="Código postal de 5 números" placeholder="28001" required>
+                <p class="ayuda">5 números.</p>
+
+                <!-- Fecha -->
+                <label for="fecha">Fecha en la que viste el problema</label>
+                <input type="date" id="fecha" min="2026-01-01" max="2027-12-31" required>
+                <p class="ayuda">Una fecha de 2026 o 2027.</p>
+
+                <!-- Lista desplegable -->
+                <label for="motivo">Motivo</label>
+                <select id="motivo" required>
+                    <option value="">Elige una opción</option>
+                    <option value="dato">Un dato incorrecto</option>
+                    <option value="duda">Duda sobre un producto</option>
+                    <option value="web">Problema con la web</option>
+                </select>
+                <p class="ayuda">Elige un motivo.</p>
+
+                <!-- Botones de opción -->
+                <fieldset>
+                    <legend>¿Cómo quieres que te respondamos?</legend>
+                    <label><input type="radio" name="respuesta" value="correo" required>Correo</label>
+                    <label><input type="radio" name="respuesta" value="telefono">Teléfono</label>
+                </fieldset>
+
+                <!-- Mensaje -->
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" rows="5" minlength="20" maxlength="500" required></textarea>
+                <p class="ayuda">Entre 20 y 500 letras.</p>
+
+                <!-- Casilla -->
+                <fieldset>
+                    <label><input type="checkbox" required>Acepto que usen mis datos para responderme.</label>
+                </fieldset>
+
+                <button class="boton" type="submit">Enviar</button>
+                <button class="boton" type="reset">Borrar</button>
+            </form>
+        </section>
+
+        <!-- Botón para volver arriba -->
+        <a class="subir" href="#arriba">↑</a>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>LaPloteina - Trabajo escolar sin relación con las marcas.</p>
+        <p>Webs oficiales:</p>
+        <p>
+            <a href="https://www.optimumnutrition.com/" target="_blank">Optimum Nutrition</a>
+            <a href="https://myprotein.es/" target="_blank">Myprotein</a>
+            <a href="https://www.hsnstore.com/" target="_blank">HSN</a>
+            <a href="https://www.prozis.com/es/es" target="_blank">Prozis</a>
+            <a href="https://shop.biotechusa.com/" target="_blank">BioTechUSA</a>
+        </p>
+    </footer>
+
+</body>
+</html>

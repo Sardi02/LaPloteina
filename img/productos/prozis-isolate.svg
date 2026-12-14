@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240">
+    <!-- Tapa -->
+    <rect x="48" y="14" width="104" height="34" rx="8" fill="#15110E" stroke="#FFFFFF" stroke-width="3"/>
+    <!-- Bote -->
+    <rect x="30" y="52" width="140" height="172" rx="22" fill="#FF5B1F" stroke="#FF5B1F" stroke-width="4"/>
+    <!-- Etiqueta -->
+    <rect x="32" y="96" width="136" height="88" fill="#15110E"/>
+    <text x="100" y="128" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold" fill="#FFFFFF">ISOLATE</text>
+    <text x="100" y="160" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold" fill="#FF5B1F">86 g</text>
+    <text x="100" y="176" text-anchor="middle" font-family="Arial" font-size="10" fill="#FFFFFF">proteína / 100 g</text>
+</svg>
